@@ -1,0 +1,33 @@
+Contact Form – Quick Notes
+
+div → used as a container (box for the form)
+
+h1 → used for heading (Contact Us)
+
+form → used to collect user data
+
+🎉Input Types
+
+input type="text" → for name
+
+input type="tel" → for phone number
+
+input type="email" → for email
+
+textarea → for message (multi-line text)
+
+button → to submit the form (Send Message)
+
+🤩 Styling
+
+width → controls size
+
+margin → space outside (used for centering)
+
+padding → space inside
+
+box-shadow → adds shadow to container
+
+border-radius → makes corners round
+
+display: block → helps in centering elements
